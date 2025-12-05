@@ -1,0 +1,11 @@
+date,number,name,shift,milk_type,quantity_liters,rate_per_liter,amount
+2025-12-05,1,Mayank,Morning,Taaza,0.000,5.00,0.00
+2025-12-05,1,Mayank,Morning,Thanda,0.000,5.00,0.00
+2025-12-05,1,Mayank,Morning,Cow,0.000,5.00,0.00
+2025-12-05,2,Mayank1,Morning,Taaza,0.000,5.00,0.00
+2025-12-05,2,Mayank1,Morning,Thanda,0.000,5.00,0.00
+2025-12-05,2,Mayank1,Morning,Cow,0.000,5.00,0.00
+2025-12-05,1,Mayank,Morning,Taaza,5.000,5.00,25.00
+2025-12-05,1,Mayank,Morning,Thanda,5.000,5.00,25.00
+2025-12-05,2,Mayank1,Morning,Taaza,5.000,5.00,25.00
+2025-12-05,2,Mayank1,Morning,Cow,5.000,5.00,25.00
